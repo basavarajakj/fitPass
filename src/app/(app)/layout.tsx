@@ -5,7 +5,7 @@ function AppLayout({ children }: { children: React.ReactNode }) {
   return (
     <ClerkProvider>
       {children}
-      
+     
       <SanityLive />
     </ClerkProvider>
   );
